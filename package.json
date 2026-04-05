@@ -1,0 +1,17 @@
+{
+  "name": "gitlab-planner-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that fetches GitLab issues and generates implementation plans",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "gitlab-planner-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "echo 'No build step needed for plain JS'"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
